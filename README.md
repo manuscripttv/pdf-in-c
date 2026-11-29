@@ -30,6 +30,8 @@ PDF specifications: [PDF 32000-1:2008 Spec](https://opensource.adobe.com/dc-acro
 
 ### (1) hello.pdf
 
+Program: [hello.c](https://github.com/manuscripttv/pdf-in-c/blob/master/hello.c)
+
 ```text
 %PDF-1.4                        <--- file header
 1 0 obj Catalog                 <--- file body objects (see hierarchy above)
@@ -54,6 +56,8 @@ byte_offset_of_xref_start
 ```
 
 ### (2) a better hello.pdf
+
+Program: [tbd](tbd)
 
 #### Main patterns
 
