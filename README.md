@@ -1,8 +1,14 @@
 # pdf-in-c
 
-## lets create a pdf file in c
+lets create a pdf file in c
 
-### general notes
+## Table of contents
+
+- [notes](#notes) 
+- [hello.pdf](#(1)-hello.pdf)
+- [a better hello.pdf](#(2)-a-better-hello.pdf)
+
+### notes
 
 PDF specifications: [PDF 32000-1:2008 Spec](https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf)
 
@@ -23,8 +29,6 @@ PDF specifications: [PDF 32000-1:2008 Spec](https://opensource.adobe.com/dc-acro
 ```
 
 ### (1) hello.pdf
-
-#### general structure
 
 ```text
 %PDF-1.4                        <--- file header
@@ -48,3 +52,36 @@ startxref
 byte_offset_of_xref_start
 %%EOF
 ```
+
+### (2) a better hello.pdf
+
+#### Main patterns
+
+- 1. there is a dependancy 'tree' that exists
+- 2. pagetree and page refer to each other
+- 3. dont hard code the element id. use a generator instead
+- 4. update the write functions to use this id generator and update count
+
+#### Core steps
+
+##### (i) Data structure required
+
+- PdfPage
+- PdfDoc
+- PdfWriter
+
+##### (ii) Build phase functions
+
+- pdf_add_page()
+- pdf_add_text()
+
+##### (iii) Low level PDF writer helpers
+
+- reserve_id()
+- write_object()
+- add_object()
+- add_stream()
+
+##### (iv) Serialize phase / write doc to disk
+
+- pdf_save()
