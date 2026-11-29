@@ -6,7 +6,7 @@ lets create a pdf file in c
 
 - [notes](#notes) 
 - [hello.pdf](#(1)-hello.pdf)
-- [a better hello.pdf](#(2)-a-better-hello.pdf)
+- [a better hello.c](#(2)-a-better-hello.c)
 
 ### notes
 
@@ -55,7 +55,7 @@ byte_offset_of_xref_start
 %%EOF
 ```
 
-### (2) a better hello.pdf
+### (2) a better hello.c
 
 Program: [tbd](tbd)
 
